@@ -5076,6 +5076,54 @@ footer {
     color: var(--pink-dark);
 }
 
+/* Sunflower pattern contents use the site's warm neutral and blush palette. */
+.sunflower-contents {
+    max-width: 720px;
+    margin: -12px auto 56px;
+    padding: 22px 24px;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+}
+
+.sunflower-contents h2 {
+    margin: 0 0 14px;
+    color: var(--brown);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.sunflower-contents-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.sunflower-contents-links a {
+    padding: 8px 12px;
+    color: var(--brown);
+    background: var(--warm-white);
+    border: 1px solid var(--line);
+    font-size: 13px;
+    transition: background-color .2s ease, border-color .2s ease;
+}
+
+.sunflower-contents-links a:hover {
+    background: var(--pink-light);
+    border-color: var(--pink-light);
+}
+
+.sunflower-pattern-page [id] {
+    scroll-margin-top: 110px;
+}
+
+@media (max-width: 750px) {
+    .sunflower-contents {
+        margin: -4px auto 40px;
+        padding: 18px;
+    }
+}
+
 
 /* ORGANIZED SUPPLIES GUIDE */
 .supplies-guide-nav {
