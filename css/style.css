@@ -18,7 +18,7 @@
 
     --pink: #d98f9d;
 
-    --pink-dark: #b96f7d;
+    --pink-dark: #a35767;
 
     --pink-light: #f3dfe2;
 
@@ -6160,5 +6160,345 @@ footer {
     .waffle-scarf-page .pattern-note,
     .waffle-scarf-page .pattern-gallery {
         margin-top: 0;
+    }
+}
+
+
+/* =========================================
+   PHONE MENU LINKS AND READABLE TEXT
+   ========================================= */
+
+.menu-pages {
+    display: none;
+}
+
+@media (max-width: 750px) {
+
+    .menu-pages {
+        display: flex;
+        flex-direction: column;
+        margin-top: 24px;
+    }
+
+    .menu-pages a {
+        padding: 13px 0;
+        color: var(--brown);
+        font-size: 18px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .menu-pages a[aria-current="page"] {
+        color: var(--pink-dark);
+        font-weight: 600;
+    }
+
+    .project-info .project-category {
+        font-size: 12px;
+    }
+
+    .project-info > p:not(.project-category),
+    .patterns-grid .project-info > p:not(.project-category),
+    .latest-patterns-section .project-info > p:not(.project-category) {
+        color: #5f5451;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .footer-column p,
+    .footer-column a {
+        font-size: 15px;
+    }
+
+    .footer-bottom,
+    .footer-bottom p {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   DESIGN POLISH
+   ========================================= */
+
+/* Photo category cards */
+.categories-section .category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 0;
+    height: auto;
+    padding: 0 0 22px;
+    overflow: hidden;
+    text-align: center;
+    background: var(--warm-white);
+    border-radius: 10px;
+}
+
+.categories-section .category-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.categories-section .category-card h3 {
+    margin: 18px 14px 6px;
+}
+
+.categories-section .category-card p {
+    margin: 0 14px;
+}
+
+/* Same soft corners everywhere */
+.hero,
+.home-youtube img,
+.home-about img,
+.supplies-image img,
+.pattern-page .pattern-hero,
+.pattern-page .pattern-gallery figure,
+.pattern-video,
+.pattern-sidebar-card img,
+.popular-pattern-image,
+.recommended-image,
+.contact-gallery figure,
+.patterns-grid .project-card,
+.latest-patterns-section .project-card {
+    border-radius: 10px;
+}
+
+.hero,
+.pattern-video,
+.recommended-image,
+.contact-gallery figure {
+    overflow: hidden;
+}
+
+.hero-content {
+    border-radius: 10px 0 0 10px;
+}
+
+.hero-image {
+    border-radius: 0 10px 10px 0;
+}
+
+.categories-section .category-grid {
+    max-width: 1130px;
+}
+
+/* Popular Patterns follows the reader on computers */
+@media (min-width: 901px) {
+    .pattern-sidebar {
+        position: sticky;
+        top: min(104px, calc(100vh - 700px));
+        align-self: start;
+    }
+}
+
+/* Two smaller cards per row on phones */
+@media (max-width: 750px) {
+    .hero-content {
+        border-radius: 10px 10px 0 0;
+    }
+
+    .hero-image {
+        border-radius: 0 0 10px 10px;
+    }
+
+    .categories-section .category-grid,
+    .recommended-patterns .recommended-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+
+    .categories-section .category-card h3,
+    .recommended-info h3 {
+        font-size: 18px;
+        line-height: 1.25;
+    }
+
+    .recommended-image {
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .recommended-patterns .recommended-card:nth-child(3):last-child {
+        display: none;
+    }
+}
+
+
+/* =========================================
+   PATTERN TOOLS: DATE, JUMP, TICK BOXES
+   ========================================= */
+
+/* Stop the top bar covering headings after a jump */
+.pattern-page [id] {
+    scroll-margin-top: 100px;
+}
+
+.pattern-header .pattern-updated {
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+}
+
+.pattern-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.pattern-actions a,
+.pattern-actions button {
+    padding: 13px 22px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    border: 1px solid var(--pink-dark);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.pattern-actions .pattern-jump {
+    color: var(--warm-white);
+    background: var(--pink-dark);
+}
+
+.pattern-actions a:focus-visible,
+.pattern-actions button:focus-visible,
+.pattern-progress button:focus-visible,
+.row-check:focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 2px;
+}
+
+.pattern-progress {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 32px;
+    padding: 14px 18px;
+    color: var(--brown);
+    background: var(--pink-light);
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.pattern-progress button {
+    padding: 6px 0;
+    color: var(--brown);
+    background: none;
+    border: 0;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.row-check {
+    width: 22px;
+    height: 22px;
+    margin: 0 10px 0 0;
+    vertical-align: -5px;
+    accent-color: var(--pink-dark);
+    cursor: pointer;
+}
+
+.has-row-check.is-done {
+    opacity: 0.55;
+}
+
+/* Paper version: title, materials, abbreviations and pattern only */
+@media print {
+    .top-bar,
+    .site-header,
+    .side-menu,
+    .menu-overlay,
+    .pattern-sidebar,
+    .recommended-patterns,
+    .pattern-actions,
+    .pattern-progress,
+    .pattern-materials-link,
+    .pattern-page iframe,
+    .pattern-page img,
+    .adsbygoogle,
+    .google-auto-placed,
+    body > footer,
+    .pattern-article > *:not(.pattern-header):not(#materials):not(#abbreviations):not(#written-pattern):not(#assembly) {
+        display: none !important;
+    }
+
+    html,
+    body,
+    .pattern-page,
+    .pattern-layout > .pattern-article {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .pattern-layout {
+        display: block;
+        max-width: none;
+    }
+
+    .pattern-page .pattern-header,
+    .pattern-page .pattern-section,
+    .pattern-page .pattern-step {
+        margin-bottom: 14pt;
+        padding-bottom: 0;
+    }
+
+    .pattern-header .pattern-intro {
+        display: none;
+    }
+
+    .pattern-page .pattern-title {
+        font-size: 22pt;
+    }
+
+    .pattern-page p,
+    .pattern-page li,
+    .pattern-page span {
+        color: #000;
+        font-size: 11pt;
+        line-height: 1.45;
+    }
+
+    .has-row-check.is-done {
+        opacity: 1;
+    }
+
+    .row-check {
+        width: 12pt;
+        height: 12pt;
+    }
+
+    h2,
+    h3,
+    h4 {
+        break-after: avoid;
+    }
+
+    .pattern-page p,
+    .pattern-page li {
+        break-inside: avoid;
+    }
+
+    .pattern-article::after {
+        content: "Free pattern from stitchydays.com";
+        display: block;
+        margin-top: 16pt;
+        font-size: 10pt;
     }
 }

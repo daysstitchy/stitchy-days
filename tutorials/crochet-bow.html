@@ -107,6 +107,13 @@
 <div class="menu-overlay" id="menuOverlay"></div>
 <div class="side-menu">
     <button class="close-menu" aria-label="Close menu">×</button>
+    <nav class="menu-pages" aria-label="Pages">
+        <a href="../index.html">Home</a>
+        <a href="../written-patterns.html" aria-current="page">Written Patterns</a>
+        <a href="../supplies.html">Supplies</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
     <p class="menu-label">POPULAR</p>
     <h2>My favourite patterns!</h2>
     <div class="popular-patterns">
@@ -155,6 +162,11 @@
             <p class="pattern-intro">
                 You can customise your bow with different yarn colours to match your outfits, make it soft and subtle or bold and playful, and even add little embellishments to make it your own. It’s perfect for everyday hairstyles, special occasions, or whenever you want to add a cute, Pinterest-worthy touch to your look.
             </p>
+
+            <p class="pattern-updated">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
+            <div class="pattern-actions">
+                <a href="#written-pattern" class="pattern-jump">Jump to Pattern</a>
+            </div>
 
         </header>
 
@@ -763,5 +775,6 @@ document.querySelectorAll(".side-menu a").forEach(link => {
 });
 </script>
 
+<script src="../js/pattern.js" defer></script>
 </body>
 </html>

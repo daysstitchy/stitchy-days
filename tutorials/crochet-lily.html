@@ -103,6 +103,13 @@
 <div class="menu-overlay" id="menuOverlay"></div>
 <div class="side-menu">
     <button class="close-menu" aria-label="Close menu">×</button>
+    <nav class="menu-pages" aria-label="Pages">
+        <a href="../index.html">Home</a>
+        <a href="../written-patterns.html" aria-current="page">Written Patterns</a>
+        <a href="../supplies.html">Supplies</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
     <p class="menu-label">POPULAR</p>
     <h2>My favourite patterns!</h2>
     <div class="popular-patterns">
@@ -146,6 +153,11 @@
             <p class="pattern-intro">
                 Want to crochet a lily that looks just like a real flower? This realistic crochet lily is perfect for home decor, handmade bouquets, or a thoughtful gift. You’ll find both the written pattern and a step-by-step video tutorial to help you make your own!
             </p>
+            <p class="pattern-updated">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
+            <div class="pattern-actions">
+                <a href="#written-pattern" class="pattern-jump">Jump to Pattern</a>
+            </div>
+
         </header>
 
 
@@ -830,5 +842,6 @@ document.querySelectorAll(".side-menu a").forEach(link => {
 });
 </script>
 
+<script src="../js/pattern.js" defer></script>
 </body>
 </html>

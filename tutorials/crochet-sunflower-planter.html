@@ -106,6 +106,13 @@
 <div class="menu-overlay" id="menuOverlay"></div>
 <div class="side-menu">
     <button class="close-menu" aria-label="Close menu">×</button>
+    <nav class="menu-pages" aria-label="Pages">
+        <a href="../index.html">Home</a>
+        <a href="../written-patterns.html" aria-current="page">Written Patterns</a>
+        <a href="../supplies.html">Supplies</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
     <p class="menu-label">POPULAR</p>
     <h2>My favourite patterns!</h2>
     <div class="popular-patterns">
@@ -145,6 +152,11 @@
             <h1 class="pattern-title">Crochet Sunflower Planter Pattern</h1>
 
             <p class="pattern-intro">This little crochet sunflower is such a cute addition to your desk, shelf, or garden decor! The bright yellow petals and tiny green leaves make it a lovely piece to display around your home. You can also make one as a handmade gift for someone who loves flowers or crochet. Follow the written pattern below to make your own sunflower planter!</p>
+
+            <p class="pattern-updated">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
+            <div class="pattern-actions">
+                <a href="#written-pattern" class="pattern-jump">Jump to Pattern</a>
+            </div>
 
         </header>
 
@@ -679,5 +691,6 @@ document.querySelectorAll(".side-menu a").forEach(link => {
 });
 </script>
 
+<script src="../js/pattern.js" defer></script>
 </body>
 </html>

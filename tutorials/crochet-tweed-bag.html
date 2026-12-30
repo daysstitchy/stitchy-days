@@ -107,6 +107,13 @@
 <div class="menu-overlay" id="menuOverlay"></div>
 <div class="side-menu">
     <button class="close-menu" aria-label="Close menu">×</button>
+    <nav class="menu-pages" aria-label="Pages">
+        <a href="../index.html">Home</a>
+        <a href="../written-patterns.html" aria-current="page">Written Patterns</a>
+        <a href="../supplies.html">Supplies</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
     <p class="menu-label">POPULAR</p>
     <h2>My favourite patterns!</h2>
     <div class="popular-patterns">
@@ -154,6 +161,11 @@
             <p class="pattern-intro">
                 I love how this bag has that perfect mix of cute and party-ready! The white borders, magnetic button closure, and metal chain strap add the finishing touches. Whether you’re heading to a party, going out for dinner, or dressing up for a special occasion, this little bag is a lovely accessory to carry along.
             </p>
+
+            <p class="pattern-updated">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
+            <div class="pattern-actions">
+                <a href="#written-pattern" class="pattern-jump">Jump to Pattern</a>
+            </div>
 
         </header>
 
@@ -705,5 +717,6 @@ document.querySelectorAll(".side-menu a").forEach(link => {
 });
 </script>
 
+<script src="../js/pattern.js" defer></script>
 </body>
 </html>
